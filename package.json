@@ -1,28 +1,17 @@
 {
-  "name": "apontamentos",
+  "name": "appointments",
   "version": "1.0.0",
-  "description": "API Rest para apontamento de horas",
+  "description": "Appointments API",
   "author": "Bruno Oliveira",
-  "type": "module",
-  "main": "app.js",
+  "type": "commonjs",
+  "main": "dist/app.js",
   "scripts": {
-    "test": "mocha",
-    "start": "node app.js",
-    "dev": "nodemon app.js",
-    "lint": "eslint ./"
+    "build": "tsc"
   },
   "keywords": [],
   "license": "ISC",
-  "dependencies": {
-    "body-parser": "^1.19.0",
-    "express": "^4.17.1",
-    "express-validator": "^6.10.1",
-    "mongoose": "^5.12.6"
-  },
+  "dependencies": {},
   "devDependencies": {
-    "chai": "^4.3.4",
-    "eslint": "^7.25.0",
-    "mocha": "^8.3.2",
-    "nodemon": "^2.0.7"
+    "typescript": "^6.0.3"
   }
 }
